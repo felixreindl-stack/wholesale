@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reindl Logistics Wholesale – Markenware für Händler</title>
+<meta name="description" content="B2B-Großhandel für Markenware: Unterhaltungselektronik, Gaming, Haushaltsgeräte, Körperpflege und Spielwaren. Lieferung an Händler in Österreich und der EU – ab Lager Hörsching bei Linz.">
+<link rel="canonical" href="https://wholesale.reindl-logistics.at/">
+<style>
+  :root{--ink:#0f1b26;--muted:#5a6876;--line:#e2e7ec;--bg:#f7f9fb;--panel:#fff;--accent:#0e7c74;--accent-ink:#fff;--dark:#0b141c}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+  a{color:var(--accent)}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  /* Kopf */
+  header{position:absolute;inset:0 0 auto 0;z-index:5}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{font-weight:800;font-size:20px;letter-spacing:.2px;color:#fff;text-decoration:none}
+  .logo span{color:#7fe0d6}
+  nav a{margin-left:24px;color:#e8f0f4;text-decoration:none;font-size:15px;opacity:.9}
+  nav a:hover{opacity:1}
+  /* Titelbild */
+  .hero{position:relative;min-height:min(88vh,820px);display:flex;align-items:flex-end;color:#fff;
+        background:linear-gradient(180deg,rgba(6,14,20,.62),rgba(6,14,20,.45) 40%,rgba(6,14,20,.88)),url(img/hero.jpg) center/cover no-repeat}
+  .hero .wrap{padding-bottom:90px;padding-top:140px}
+  .eyebrow{display:inline-block;max-width:100%;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;background:rgba(127,224,214,.16);
+           color:#a9f0e8;border:1px solid rgba(127,224,214,.35);padding:6px 12px;border-radius:999px;margin-bottom:22px}
+  .hero h1{font-size:clamp(36px,6vw,66px);line-height:1.05;margin:0 0 20px;max-width:900px;letter-spacing:-.5px}
+  .hero p{font-size:clamp(18px,2.2vw,22px);max-width:660px;margin:0 0 34px;color:#dfe9ee}
+  .btns{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:15px 26px;border-radius:12px;text-decoration:none;font-weight:700}
+  .btn.ghost{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35)}
+  /* Zahlen */
+  .stats{background:var(--dark);color:#e6eef3}
+  .stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;padding:34px 20px}
+  .stat b{display:block;font-size:30px;color:#7fe0d6}
+  .stat span{font-size:15px;color:#a8b6c2}
+  section{padding:84px 0}
+  h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;margin:0 0 14px;letter-spacing:-.3px}
+  .lead{font-size:19px;color:var(--muted);max-width:720px;margin:0 0 40px}
+  /* Sortiment */
+  .kat{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .kachel{position:relative;border-radius:18px;overflow:hidden;min-height:300px;color:#fff;display:flex;align-items:flex-end;
+          box-shadow:0 10px 30px rgba(15,27,38,.12)}
+  .kachel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+  .kachel:hover img{transform:scale(1.05)}
+  .kachel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(6,14,20,.85))}
+  .kachel div{position:relative;z-index:1;padding:22px}
+  .kachel h3{margin:0 0 4px;font-size:21px;hyphens:auto;overflow-wrap:anywhere}
+  .kachel p{margin:0;font-size:15px;color:#dbe5ea}
+  /* Marken */
+  .marken{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .wand{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:8px}
+  .marke{border:1px solid var(--line);border-radius:14px;padding:18px 10px;text-align:center;font-weight:800;font-size:17px;
+         letter-spacing:.4px;background:var(--bg);color:#24323f}
+  .marke.mehr{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .klein{font-size:13.5px;color:var(--muted);margin-top:18px}
+  /* Leistungen mit Bild */
+  .split{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+  .split img{border-radius:20px;box-shadow:0 14px 40px rgba(15,27,38,.18);aspect-ratio:4/3;object-fit:cover;width:100%}
+  .liste{list-style:none;padding:0;margin:24px 0 0}
+  .liste li{padding:12px 0 12px 36px;border-bottom:1px solid var(--line);position:relative}
+  .liste li::before{content:"✓";position:absolute;left:0;top:11px;width:24px;height:24px;border-radius:50%;background:var(--accent);
+                    color:#fff;font-size:14px;display:grid;place-items:center}
+  .liste b{display:block}
+  .liste span{color:var(--muted);font-size:15.5px}
+  /* Über mich */
+  .ueber{background:linear-gradient(120deg,#0e7c74,#0b4f63);color:#eaf6f5}
+  .ueber .lead{color:#cfe9e6}
+  .ueber blockquote{margin:0;font-size:clamp(20px,2.4vw,26px);line-height:1.45;max-width:860px}
+  .ueber cite{display:block;margin-top:18px;font-style:normal;color:#a9e6df}
+  /* Kontakt */
+  .kontakt{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .card h3{margin:0 0 6px;font-size:17px;color:var(--muted);font-weight:600}
+  .card p{margin:0;font-size:19px;font-weight:600}
+  .card a{text-decoration:none}
+  /* Rechtliches */
+  .rechtlich{background:var(--panel);border-top:1px solid var(--line)}
+  .rechtlich h2{font-size:26px}
+  .rechtlich h3{font-size:16px;margin:20px 0 4px}
+  .rechtlich p{margin:0 0 6px;color:var(--muted);font-size:15px}
+  footer{background:var(--dark);color:#8fa0ae;padding:28px 0;font-size:14px}
+  footer a{color:#b7c6d1}
+  @media (max-width:820px){nav{display:none}.split{grid-template-columns:1fr}.hero{min-height:78vh}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#">Reindl Logistics <span>Wholesale</span></a>
+  <nav><a href="#sortiment">Sortiment</a><a href="#marken">Marken</a><a href="#leistungen">Leistungen</a><a href="#kontakt">Kontakt</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <span class="eyebrow">B2B-Großhandel · Hörsching bei Linz</span>
+  <h1>Markenware für Händler.<br>Zuverlässig. Schnell. Fair kalkuliert.</h1>
+  <p>Unterhaltungselektronik, Gaming, Haushaltsgeräte, Körperpflege und Spielwaren bekannter Hersteller – für Online- und Fachhändler in Österreich und der ganzen EU.</p>
+  <div class="btns"><a class="btn" href="#kontakt">Händleranfrage stellen</a><a class="btn ghost" href="#sortiment">Sortiment ansehen</a></div>
+</div></div>
+
+<div class="stats"><div class="wrap">
+  <div class="stat"><b>100+</b><span>Marken im Sortiment</span></div>
+  <div class="stat"><b>EU-weit</b><span>Lieferung per Paket &amp; Spedition</span></div>
+  <div class="stat"><b>Karton bis Palette</b><span>flexible Abnahmemengen</span></div>
+  <div class="stat"><b>Eigenes Lager</b><span>mit Prep-Center in Oberösterreich</span></div>
+</div></div>
+
+<section id="sortiment"><div class="wrap">
+  <h2>Unser Sortiment</h2>
+  <p class="lead">Originalverpackte Neuware aus etablierten Bezugsquellen – laufend wechselnde Posten zu attraktiven Großhandelskonditionen.</p>
+  <div class="kat">
+    <div class="kachel"><img src="img/elektronik.jpg" alt="Kameras, Kopfhörer und Elektronikzubehör" loading="lazy"><div><h3>Unterhaltungselektronik</h3><p>TV, Audio, Kameras, Zubehör</p></div></div>
+    <div class="kachel"><img src="img/gaming.jpg" alt="Game-Controller in Neonlicht" loading="lazy"><div><h3>Gaming</h3><p>Konsolen, Controller, Spiele</p></div></div>
+    <div class="kachel"><img src="img/haushalt.jpg" alt="Moderne Küche mit Haushaltsgeräten" loading="lazy"><div><h3>Haushalt &amp; Küche</h3><p>Kaffee, Küche, Reinigung</p></div></div>
+    <div class="kachel"><img src="img/pflege.jpg" alt="Körperpflege- und Kosmetikprodukte" loading="lazy"><div><h3>Körperpflege &amp; Beauty</h3><p>Rasur, Mundpflege, Kosmetik</p></div></div>
+    <div class="kachel"><img src="img/audio.jpg" alt="Kopfhörer auf gelbem Hintergrund" loading="lazy"><div><h3>Audio &amp; Mobile</h3><p>Kopfhörer, Lautsprecher, Smartphones</p></div></div>
+    <div class="kachel"><img src="img/kartons.jpg" alt="Versandkartons" loading="lazy"><div><h3>Spielwaren &amp; mehr</h3><p>Bausteine, Spielfiguren, Saisonware</p></div></div>
+  </div>
+</div></section>
+
+<section id="marken" class="marken"><div class="wrap">
+  <h2>Marken in unserem Sortiment – zum Beispiel</h2>
+  <p class="lead">Eine Auswahl der Hersteller, deren Ware wir regelmäßig führen. Aktuelle Verfügbarkeit und Mengen auf Anfrage.</p>
+  <div class="wand">
+    <div class="marke">Samsung</div><div class="marke">Philips</div><div class="marke">Sony</div><div class="marke">LG</div>
+    <div class="marke">LEGO</div><div class="marke">Oral-B</div><div class="marke">Braun</div><div class="marke">Dyson</div>
+    <div class="marke">De'Longhi</div><div class="marke">JBL</div><div class="marke">Sennheiser</div><div class="marke">HP</div>
+    <div class="marke">Bosch</div><div class="marke">Motorola</div><div class="marke">Nintendo</div><div class="marke">PlayStation</div>
+    <div class="marke">Playmobil</div><div class="marke">Wilkinson Sword</div><div class="marke">NIVEA</div><div class="marke">Maybelline</div>
+    <div class="marke">Rituals</div><div class="marke">SodaStream</div><div class="marke">Hasbro</div><div class="marke mehr">und viele mehr</div>
+  </div>
+  <p class="klein">Alle genannten Marken und Produktnamen sind Eigentum der jeweiligen Inhaber. Wir handeln mit Originalware dieser Hersteller und sind, sofern nicht ausdrücklich angegeben, kein autorisierter Vertriebspartner der Markeninhaber.</p>
+</div></section>
+
+<section id="leistungen"><div class="wrap split">
+  <div>
+    <h2>Mehr als nur Ware</h2>
+    <p class="lead" style="margin-bottom:0">Aus unserem eigenen Lager mit Prep-Center liefern wir genau so, wie Sie es brauchen.</p>
+    <ul class="liste">
+      <li><b>Flexible Mengen</b><span>Vom einzelnen Karton bis zur vollen Palette – auch gemischt.</span></li>
+      <li><b>Versand EU-weit</b><span>Paket oder Spedition, auf Wunsch direkt an Ihr Fulfillment-Lager.</span></li>
+      <li><b>Marktplatz-fertig</b><span>Etikettiert und vorbereitet für Amazon FBA und andere Marktplätze.</span></li>
+      <li><b>Persönlich &amp; schnell</b><span>Ein fester Ansprechpartner, kurze Wege, rasche Angebote.</span></li>
+    </ul>
+  </div>
+  <img src="img/logistik.jpg" alt="LKW auf einer Landstraße aus der Luft" loading="lazy">
+</div></section>
+
+<section class="ueber"><div class="wrap">
+  <h2>Über mich</h2>
+  <blockquote>„Seit Jahren bin ich im Amazon- und Onlinehandel zu Hause und bereite mit meinem Prep-Center in Hörsching täglich Ware für Händler vor. Diese Erfahrung steckt in jedem Auftrag: verlässliche Bezugsquellen, saubere Abwicklung und Lieferungen, auf die Sie sich verlassen können.“
+  <cite>Felix Reindl, Inhaber</cite></blockquote>
+</div></section>
+
+<section id="kontakt"><div class="wrap">
+  <h2>Werden Sie Handelspartner</h2>
+  <p class="lead">Schreiben Sie uns kurz, welche Marken und Mengen Sie interessieren – wir melden uns mit einem Angebot.</p>
+  <div class="kontakt">
+    <div class="card"><h3>E-Mail</h3><p><a href="mailto:office@reindl-logistics.at?subject=H%C3%A4ndleranfrage%20Gro%C3%9Fhandel">office@reindl-logistics.at</a></p></div>
+    <div class="card"><h3>Telefon</h3><p><a href="tel:+436605720057">+43 660 5720057</a></p></div>
+    <div class="card"><h3>Lager</h3><p>Hofgasse 11<br>4063 Hörsching, Österreich</p></div>
+  </div>
+</div></section>
+
+<section id="impressum" class="rechtlich"><div class="wrap">
+  <h2>Impressum</h2>
+  <p>Informationspflicht laut § 5 E-Commerce-Gesetz, § 14 Unternehmensgesetzbuch und Offenlegungspflicht laut § 25 Mediengesetz.</p>
+  <h3>Unternehmen</h3>
+  <p>Reindl Logistics Enterprise – Inhaber Felix Reindl (Einzelunternehmen)<br>Saphirstraße 5, 4611 Buchkirchen, Österreich</p>
+  <h3>Kontakt</h3>
+  <p>Tel.: +43 660 5720057 · E-Mail: office@reindl-logistics.at</p>
+  <h3>Unternehmensdaten</h3>
+  <p>UID-Nummer: ATU75194415</p>
+  <p>Unternehmensgegenstand: Großhandel sowie Lager- und Logistikdienstleistungen</p>
+  <p>Mitglied der Wirtschaftskammer Oberösterreich</p>
+  <p>Gewerbebehörde: Bezirkshauptmannschaft Wels-Land</p>
+  <p>Anwendbare Rechtsvorschriften: Gewerbeordnung, abrufbar unter <a href="https://www.ris.bka.gv.at" rel="noopener">www.ris.bka.gv.at</a></p>
+  <h3>Hinweis</h3>
+  <p>Unser Angebot richtet sich ausschließlich an Unternehmer (B2B). Wir sind nicht verpflichtet und nicht bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+  <p>Bildnachweis: Fotos von Unsplash (Unsplash-Lizenz).</p>
+
+  <h2 id="datenschutz" style="margin-top:44px">Datenschutz</h2>
+  <p>Diese Website verwendet keine Cookies, kein Tracking und keine eingebundenen Drittanbieter-Dienste. Beim Aufruf verarbeitet der Hosting-Anbieter (GitHub Pages, GitHub Inc.) technisch notwendige Zugriffsdaten wie die IP-Adresse zur Auslieferung und Sicherheit der Seite (Art. 6 Abs. 1 lit. f DSGVO).</p>
+  <p>Wenn Sie uns per E-Mail oder Telefon kontaktieren, verwenden wir Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage und für die Geschäftsbeziehung (Art. 6 Abs. 1 lit. b DSGVO). Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch sowie auf Beschwerde bei der österreichischen Datenschutzbehörde.</p>
+  <p>Verantwortlich: Felix Reindl, Saphirstraße 5, 4611 Buchkirchen, office@reindl-logistics.at</p>
+</div></section>
+
+<footer><div class="wrap">© 2026 Reindl Logistics Enterprise · Großhandel für Händler · <a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></div></footer>
+</body>
+</html>
